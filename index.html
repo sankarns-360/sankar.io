@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankara Narayanan Sriraman – SDET Portfolio</title>
+<meta name="description" content="SDET with 9 years of QA experience: Karate, Selenium, Cypress, CI/CD pipelines, and AI-assisted automation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✅</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F2F4F8;--ink:#0F1B2D;--mut:#5A667A;--line:#D5DBE6;--card:#fff;--cobalt:#2F5BC4;--pass:#0E9F5B;--now:#C97F00;--grid:rgba(47,91,196,.06)}
+:root[data-theme=dark]{--paper:#0C1220;--ink:#E8EDF7;--mut:#93A0B8;--line:#223049;--card:#121B2E;--cobalt:#86A8FF;--pass:#3DDC97;--now:#F2B84B;--grid:rgba(134,168,255,.06)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.6 "Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:var(--paper);
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+a{color:var(--cobalt)}:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.mono{font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;font-size:.88rem}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px;overflow-x:auto}
+nav a{color:var(--mut);text-decoration:none;font-weight:500;white-space:nowrap}nav a:hover{color:var(--ink)}
+nav b{margin-right:auto;font-weight:700;color:var(--ink)}
+button{font:inherit;color:inherit;cursor:pointer}
+.ico{background:none;border:1px solid var(--line);border-radius:8px;padding:4px 10px}
+section{padding:72px 0 8px}
+h1{font-size:clamp(2.6rem,7.5vw,5.6rem);line-height:.98;letter-spacing:-.035em;font-weight:800;margin:0 0 16px;font-stretch:75%}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.02em;margin:0 0 24px;font-weight:700}
+.role{font-size:1.35rem;font-weight:600;margin:0 0 12px}
+.lede{max-width:62ch;color:var(--mut);margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1.5px solid var(--ink);background:none;text-decoration:none;color:var(--ink);font-weight:600}
+.btn.pri{background:var(--cobalt);border-color:var(--cobalt);color:#fff}:root[data-theme=dark] .btn.pri{color:#0C1220}
+.run{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.run>.mono{color:var(--mut);margin:0 0 18px}
+.track{display:grid;grid-template-columns:repeat(4,1fr);position:relative;margin-bottom:20px}
+.track::before,.track::after{content:"";position:absolute;left:12.5%;right:12.5%;top:13px;height:3px;background:var(--line)}
+.track::after{background:var(--pass);transform-origin:left;transform:scaleX(0);transition:transform 1.8s ease-out .2s}
+.go .track::after{transform:scaleX(1)}
+.st{background:none;border:0;text-align:center;position:relative;z-index:1;padding:0 4px}
+.dot{display:block;width:28px;height:28px;border-radius:50%;margin:0 auto 8px;border:3px solid var(--line);background:var(--card);transition:.3s}
+.go .st .dot{border-color:var(--pass);background:var(--pass);transition-delay:calc(var(--i)*.5s)}
+.go .st.now .dot{border-color:var(--now);background:var(--now);animation:pulse 1.6s ease-in-out infinite 2.4s}
+@keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--now) 25%,transparent)}}
+.st b{display:block;font-size:.95rem}.st span{display:block;color:var(--mut);font-size:.82rem}
+.log{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.log li{opacity:0;transform:translateY(4px);transition:.4s;transition-delay:calc(var(--i)*.5s + .3s)}
+.go .log li{opacity:1;transform:none}
+.log .ok{color:var(--pass);font-weight:700}.log .run2{color:var(--now);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:500}
+.chip[aria-pressed=true],.chip[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.15rem;letter-spacing:-.01em}.card p{margin:0 0 12px;color:var(--mut);font-size:.98rem}
+.tag{display:inline-block;margin:0 6px 4px 0;color:var(--cobalt);font-size:.8rem}
+.card[hidden]{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;list-style:none;font-weight:600}
+summary::-webkit-details-marker{display:none}summary small{color:var(--mut);font-weight:400;font-size:.95rem}
+summary::before{content:"+";font-weight:700;color:var(--cobalt);width:1ch}details[open] summary::before{content:"–"}
+summary span{flex:1}details ul{margin:0;padding:0 24px 18px 42px;color:var(--ink)}details li{margin-bottom:8px}
+.sk{display:grid;grid-template-columns:150px 1fr;gap:10px 16px;margin:0}.sk dt{font-weight:600}.sk dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.sk i{font-style:normal;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 10px;font-size:.92rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}.two p{margin:0 0 14px}
+.aw{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.aw p{margin:0;color:var(--mut);font-size:.95rem}.aw time{color:var(--mut);white-space:nowrap}
+footer{padding:64px 0 48px;color:var(--mut)}
+@media(max-width:720px){.two{grid-template-columns:1fr}.sk{grid-template-columns:1fr}.st span{display:none}.st b{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.track::after{transform:scaleX(1)}.log li{opacity:1;transform:none}.dot{background:var(--pass)!important;border-color:var(--pass)!important}html{scroll-behavior:auto}}
+
+[hidden]{display:none!important}
+nav{overflow:visible}#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--cobalt),var(--pass));z-index:2}
+nav a{transition:color .2s,box-shadow .25s;padding:6px 0}nav a.on{color:var(--ink);box-shadow:inset 0 -3px var(--cobalt)}
+#top{position:relative}#top::before{content:"";position:absolute;inset:-40px -40px auto;height:620px;pointer-events:none;z-index:-1;background:radial-gradient(440px circle at var(--sx,72%) var(--sy,18%),color-mix(in srgb,var(--cobalt) 18%,transparent),transparent 70%)}
+h1 .w{display:inline-block;white-space:nowrap}h1 .w span{display:inline-block;transition:font-stretch .5s,font-weight .5s,transform .45s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--i)*16ms)}
+h1:hover .w span{font-stretch:100%;font-weight:600;transform:translateY(-6px)}
+.btn{position:relative;overflow:hidden;isolation:isolate;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s,color .3s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:translateY(102%);transition:transform .35s cubic-bezier(.7,0,.2,1)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--cobalt);color:var(--paper)}.btn:hover::before{transform:none}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.3;transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}@keyframes rip{to{transform:scale(1);opacity:0}}
+.chip{transition:transform .25s cubic-bezier(.3,1.6,.5,1),background .2s,color .2s,box-shadow .2s}.chip:hover{transform:translateY(-3px) rotate(-1.5deg);box-shadow:0 4px 0 var(--cobalt)}.chip:active{transform:scale(.93)}
+.spec{--tick:#3DDC97;background:var(--ink);color:var(--paper);border-radius:14px;padding:24px;margin-bottom:16px}:root[data-theme=dark] .spec{--tick:#0E9F5B}
+.spec .mono:first-child{opacity:.65;margin:0}.obj{font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:600;line-height:1.3;letter-spacing:-.01em;margin:.7rem 0 1.1rem;max-width:62ch}
+.spec ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}.spec li{opacity:0;transform:translateX(-10px);transition:.45s calc(var(--i)*.35s + .5s)}.spec.go li{opacity:1;transform:none}
+.spec li::before{content:"✔ ";color:var(--tick);font-weight:700}
+.band{overflow:hidden;border-block:1px solid var(--line);margin:56px 0 0;padding:14px 0;background:var(--card)}
+.belt{display:flex;gap:40px;width:max-content;animation:belt 38s linear infinite}.band:hover .belt{animation-play-state:paused}
+.belt span{font-weight:700;font-size:1.3rem;letter-spacing:-.01em;white-space:nowrap}.belt span::after{content:"✦";margin-left:40px;color:var(--cobalt)}@keyframes belt{to{transform:translateX(-50%)}}
+.card{position:relative;transition:transform .15s ease-out,border-color .25s}.card:hover{border-color:var(--cobalt)}
+.card::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:2px;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),var(--cobalt),transparent 65%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}.card:hover::after{opacity:1}
+.aw{transition:padding .25s,background .25s}.aw:hover{padding-left:14px;background:color-mix(in srgb,var(--cobalt) 8%,transparent)}
+details{transition:border-color .25s,transform .25s}details:hover{border-color:var(--cobalt);transform:translateX(4px)}
+.rv{opacity:0}.rv.in{opacity:1;animation:up .55s backwards}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1}.spec li{opacity:1;transform:none}.belt{animation:none}}
+</style>
+</head>
+<body>
+<nav><i id="bar"></i><div class="wrap"><b>Sankar's Portfolio</b><a href="#work">Work</a><a href="#about">About</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#recog">Achievements</a><a href="#certs-s">Certifications</a><a href="#edu">Education</a><a href="#contact">Contact</a><button class="ico" id="theme" aria-label="Toggle dark mode">◐</button></div></nav>
+
+<main class="wrap">
+<section id="top" style="padding-top:64px">
+  <h1 id="name" aria-label="Sankara Narayanan Sriraman">Sankara Narayanan Sriraman</h1>
+  <p class="role">SDET who breaks things on purpose, so your users never do.</p>
+  <p class="lede">Software Development Engineer in Test with 9 years of QA across finance and banking, aerospace, and entertainment. I build API and UI automation frameworks, wire them into CI/CD, and use AI tools to make testing faster.</p>
+  <div class="cta"><a class="btn pri" href="#work">See my work</a><a class="btn" id="resume" href="#" hidden>Download resume</a><a class="btn" href="#contact">Get in touch</a></div>
+  <div class="spec" id="spec"><p class="mono">career.objective.spec</p>
+    <p class="obj">Adaptable problem-solver committed to continuous learning and integrating AI tools into daily workflows to boost productivity, optimize processes, and deliver creative, forward-thinking solutions.</p>
+    <ul class="mono"><li style="--i:0">it("keeps learning, every day")</li><li style="--i:1">it("integrates AI tools into daily workflows")</li><li style="--i:2">it("boosts productivity and optimizes processes")</li><li style="--i:3">it("delivers creative, forward-thinking solutions")</li></ul></div>
+  <div class="run" id="run">
+    <p class="mono">$ run career --env production</p>
+    <div class="track" id="track"></div>
+    <ul class="log mono" id="log"></ul>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="belt" id="belt"></div></div>
+
+<section id="work"><h2>Selected work</h2>
+  <div class="chips" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="grid" id="projects"></div>
+</section>
+
+<section id="about"><h2>About</h2>
+  <div class="two">
+    <div><p>I'm a results-driven SDET with 9 years of QA experience and 7.5+ years in automation testing, API validation, and regression coverage using Cucumber, Karate, Cypress, Selenium, Java, SQL, and Bruno.</p><p>I'm proficient in SDLC, Agile/Scrum, and Waterfall, and I spent 1.5 years supporting Java backend work.</p></div>
+    <div><p>I like improving how teams test: cleaner frameworks, stronger code reviews, and mentoring junior engineers on complex automation logic.</p><p>I'm committed to continuous learning and to bringing AI tools into daily workflows to boost productivity and deliver creative, forward-thinking solutions.</p></div>
+  </div>
+</section>
+
+<section id="exp"><h2>Experience</h2><div id="jobs"></div></section>
+
+<section id="skills"><h2>Skills</h2>
+  <div class="chips" role="tablist" aria-label="Skill level"><button class="chip" role="tab" id="t-p" aria-selected="true">Primary</button><button class="chip" role="tab" id="t-s" aria-selected="false">Secondary</button></div>
+  <dl class="sk" id="sk"></dl>
+</section>
+
+<section id="recog"><h2>Recognition &amp; Achievements</h2><div id="aw"></div></section>
+
+<section id="certs-s"><h2>Certifications</h2><div id="certs"></div></section>
+
+<section id="edu"><h2>Education</h2>
+  <div class="card"><h3>G.K.M College of Engineering &amp; Technology</h3><p>Bachelor's in Computer Science Engineering · 6.86 CGPA · Affiliated to Anna University, 2017</p></div>
+</section>
+
+<section id="contact"><h2>Contact</h2>
+  <p class="lede">Open to SDET and test automation roles. Based in Chennai, India. Speaks Tamil and English.</p>
+  <div class="cta">
+    <button class="btn pri" id="mail">Copy email</button>
+    <button class="btn" id="tel">Show phone number</button>
+    <a class="btn" id="li" href="#" hidden>LinkedIn</a>
+  </div>
+  <p class="mono" id="msg" role="status" aria-live="polite"></p>
+</section>
+</main>
+<footer class="wrap"><p>© 2027 Sankara Narayanan Sriraman</p></footer>
+
+<script>
+/* ===== Edit these, then commit. Empty values keep a link hidden. ===== */
+const CONFIG={linkedin:"https://www.linkedin.com/in/sankara-narayanan-03495078/",resume:"resume.pdf"}; // e.g. resume:"Sankara_Narayanan_Sriraman_SDET_2027.pdf"
+const $=s=>document.querySelector(s),E=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h)e.innerHTML=h;return e};
+const jobs=[
+{id:"cx",org:"Comcast India Engineering Centre",role:"SDET 3 – QA Testing",when:"Jan 2024 – Present",short:"Comcast",yr:"2024–now",now:1,log:"SDET 3 · Karate framework, CI/CD, PAT-BOT",b:[
+"Architected a reusable Karate framework from scratch to scale API test coverage across multiple microservices.",
+"Designed GitHub Actions pipelines for PR checks, on-demand, scheduled regression, and production smoke runs, enabling fully automated CI/CD from code push to deployment.",
+"Built a Test Summary Dashboard with Python and GitHub Pages for real-time visibility across services, environments, and regions.",
+"Created AI prompts and skills to accelerate automation development and testing workflows.",
+"Executed functional testing in ALM Octane with strong traceability and audit-ready folders, delivering most coverage via Cypress BDD Cucumber automation.",
+"Fixed broken automation scripts and enhanced the framework to improve code quality, reusability, and execution speed.",
+"Managed Concourse CI pipelines and independently migrated them to GitHub Actions with minimal documentation.",
+"Addressed technical debt by implementing Open PR Slack notifications (JavaScript, Git CLI, GitHub Actions) and built PAT-BOT, a Slack bot integrating GitHub, Concourse, JIRA, and ALM for automated reporting.",
+"Performed the highest number of code reviews on the team, enforcing best practices, code hygiene, and clean folder structure.",
+"Mentored junior team members on complex automation logic and framework-level challenges, and contributed innovative solutions to improve team productivity."]},
+{id:"tcs",org:"Tata Consultancy Services Limited",role:"Engineer-Automation Testing",when:"Dec 2021 – Dec 2023",short:"TCS",yr:"2021–23",log:"Automation Engineer · aerospace API testing",b:[
+"Created test plans and test cases in Azure TestPlans and executed them through automation frameworks.",
+"Performed core API testing for training and professional services APIs in an aerospace client product.",
+"Developed automated scripts in a BDD framework using HTTP builders for API calls.",
+"Built sanity scripts to validate APIs across environments and confirm core functionality.",
+"Logged defects in Azure Boards and tracked them through closure.",
+"Developed reusable Selenium scripts for the training document generation and upload portal while maintaining code coverage and quality.",
+"Committed scripts regularly to the Azure DevOps Repository for version control and collaboration (previously GitHub).",
+"Prepared sprint kickoff and sign-off reports and shared release artifacts across teams.",
+"Mentored junior resources and created backups to support multiple teams and ensure continuity."]},
+{id:"inf",org:"Infosys Limited",role:"Test Engineer",when:"Mar 2019 – Nov 2021",short:"Infosys",yr:"2019–21",log:"Test Engineer · 150+ regression scenarios, unattended",b:[
+"Analyzed requirements and created comprehensive test plans and test scenarios, including feasibility assessment for automation candidates.",
+"Reviewed test cases to ensure accurate coverage of requirements and business processes, maintaining traceability across releases.",
+"Executed daily sanity checks in SIT and UAT environments using automation scripts and distributed reports to QA, Dev, Support, and Build teams.",
+"Built and maintained a regression suite for existing functionality and executed it in unattended mode using TeamCity, running 150+ automated scenarios with consistent overnight coverage.",
+"Developed reusable Selenium automation scripts to handle complex UI scenarios including multiple window handles, dynamic pop-ups, frame switching, and exception handling, ensuring reliable test execution across multi-tab workflows.",
+"Developed reusable automation scripts for new sprint and release requirements, and validated execution results against expected outcomes.",
+"Initiated automation for 2 modules and executed it within a month.",
+"Committed scripts regularly to Bitbucket for version control, maintaining clean branching and script history.",
+"Validated feed files and request/response XMLs after daily event runs to ensure data integrity across integrations and implemented XML validation in automation using the LISA tool.",
+"Configured virtual machines for batch execution and scheduled automated builds in TeamCity for unattended regression runs.",
+"Prepared and executed SQL queries to verify backend data integrity against frontend-displayed values.",
+"Analyzed bugs and errors at branch level, coordinated fixes with appropriate teams, and tracked issues through resolution.",
+"Uploaded test cases in JIRA, mapped them to test cycles, and maintained execution status through closure.",
+"Prepared sign-off documentation and uploaded test artifacts in JIRA for audit and release readiness."]},
+{id:"pix",org:"Pixstone Images Pvt Ltd",role:"Production Coordinator",when:"Dec 2017 – Mar 2019",short:"Pixstone",yr:"2017–19",log:"Production Coordinator · pipeline testing",b:[
+"Supported pipeline development, tested core pipeline workflows, and retested reported defects.",
+"Handled client calls and queries on deliverables, analyzed tasks, planned production, and tracked deadlines.",
+"Coordinated with vendors to ensure timely delivery of outputs."]}];
+const projects=[
+["Reusable Karate framework","Built from scratch to scale API test coverage across multiple microservices, so adding a new service stays simple.","api auto","Karate · API · BDD"],
+["CI/CD on GitHub Actions","Pipelines for PR checks, on-demand runs, scheduled regression, and production smoke runs, automated from code push to deployment. Also migrated legacy Concourse pipelines independently.","cicd","GitHub Actions · Concourse"],
+["Test Summary Dashboard","A Python-generated page hosted on GitHub Pages that shows suite runs and results across services, environments, and regions.","cicd auto","Python · GitHub Pages"],
+["PAT-BOT","A Slack bot integrated with GitHub, Concourse, JIRA, and ALM that fetches reports and triggers builds. Won the Spotlight Award (Feb 2025).","ai","Slack · JIRA · ALM"],
+["Open PR notifier","Slack notifications that tell the team about open PRs and their status through scheduled tasks. Won the High Five Champ Award (Jul 2024).","ai cicd","JavaScript · Git CLI · Actions"],
+["AI prompts and skills","Prompts and skills that speed up automation development and improve testing workflows.","ai","AI · Prompting"],
+["Unattended regression suite","150+ automated scenarios run overnight on TeamCity with consistent coverage. Won Automation Star of the Year (Dec 2020).","auto cicd","TeamCity · Selenium"],
+["Complex Selenium handling","Reusable scripts for multiple window handles, dynamic pop-ups, frame switching, and exception handling across multi-tab workflows.","auto","Selenium · Java"]];
+const skills={p:[["Automation & API","Karate, Selenium, Cucumber, BDD, Bruno, Maven"],["Languages & DB","Java, SQL"],["CI/CD","GitHub Actions, Concourse"],["Testing","Functional, Regression, API, Smoke"],["Tools & IDE","IntelliJ, Eclipse, VS Code, ALM Octane, JIRA, GitHub"],["Process & AI","Agile/Scrum, AI Prompts, AI Skills"]],
+s:[["Automation & API","TestNG, Postman, Cypress, UFT"],["Languages & DB","Python, JavaScript"],["CI/CD","TeamCity, Azure Pipelines"],["Testing","Sanity, SIT, UAT, E2E"],["Tools & IDE","Azure DevOps, Git, Bitbucket, Azure Repos, JFrog"],["Process & AI","Waterfall, Slack Bots, MCPs, RAGs"]]};
+const awards=[["Spotlight Award, Comcast","Feb 2025","For a Slack bot that interacts with JIRA, GitHub, Concourse, and ALM to fetch reports and trigger builds."],["High Five Champ Award, Comcast","Jul 2024","For a Slack bot that notifies the team daily on open PRs and their status through scheduled tasks."],["Star of the Quarter Award, TCS","Jul 2023","For implementing defect lifecycle management for the team and logging bugs in Azure DevOps."],["Knowledge Sharing Session on Defect Life Cycle Management, TCS","Jun 2023","Account-level informative session."],["Star of the Quarter Award, TCS","Sept 2022","For completing all testing activities within the time band."],["Automation Star of the Year, Infosys","Dec 2020","For executing 150+ scenarios in the automation regression suite in unattended mode."],["SDET Professional & DevOps Professional, Infosys","Jun 2020","Infosys certified."]];
+const certs=[["Large Scale Data Analytics Driven System Design, IITM Pravartak","2026"],["ISTQB Foundation Level Certificate in Software Testing, ISTQB","2019"],["ISTQB Foundation Level Agile Tester, ISTQB","2019"]];
+
+/* pipeline hero: oldest stage first */
+const order=[...jobs].reverse();
+order.forEach((j,i)=>{const b=E("button","st"+(j.now?" now":""),`<span class="dot"></span><b>${j.short}</b><span>${j.yr}</span>`);b.style.setProperty("--i",i);b.setAttribute("aria-label",`${j.short}, ${j.yr}. Open experience`);
+ b.onclick=()=>{const d=$("#"+j.id);d.open=true;d.scrollIntoView({behavior:"smooth",block:"start"})};$("#track").append(b);
+ const l=E("li","",`<span class="${j.now?"run2":"ok"}">${j.now?"running":"passed "}</span> ${j.log}`);l.style.setProperty("--i",i);$("#log").append(l)});
+requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll("#run,#spec").forEach(e=>e.classList.add("go")),150));
+
+/* projects with filters */
+const F=[["all","All"],["api","API"],["auto","Automation"],["cicd","CI/CD"],["ai","Bots & AI"]];
+projects.forEach(p=>{const c=E("article","card",`<h3>${p[0]}</h3><p>${p[1]}</p><span class="tag mono">${p[3]}</span>`);c.dataset.t=p[2];$("#projects").append(c)});
+F.forEach(([k,n],i)=>{const b=E("button","chip",n);b.setAttribute("aria-pressed",i==0);b.onclick=()=>{$("#filters").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));
+ document.querySelectorAll("#projects .card").forEach(c=>c.hidden=!(k=="all"||c.dataset.t.split(" ").includes(k)))};$("#filters").append(b)});
+
+/* experience accordion (one open at a time) */
+jobs.forEach(j=>{const d=E("details","",`<summary><span>${j.role}, ${j.org}</span><small>${j.when}</small></summary><ul>${j.b.map(x=>`<li>${x}</li>`).join("")}</ul>`);d.id=j.id;d.name="exp";d.open=!!j.now;$("#jobs").append(d)});
+
+/* skills tabs */
+function showSk(k){$("#t-p").setAttribute("aria-selected",k=="p");$("#t-s").setAttribute("aria-selected",k=="s");
+ $("#sk").innerHTML=skills[k].map(([a,v])=>`<dt>${a}</dt><dd>${v.split(", ").map(x=>`<i>${x}</i>`).join("")}</dd>`).join("")}
+$("#t-p").onclick=()=>showSk("p");$("#t-s").onclick=()=>showSk("s");showSk("p");
+
+awards.forEach(a=>$("#aw").append(E("div","aw",`<div><b>${a[0]}</b><p>${a[2]}</p></div><time>${a[1]}</time>`)));
+certs.forEach(c=>{const p=c[0].split(", ");$("#certs").append(E("div","aw",`<div><b>${p[0]}</b><p>${p.slice(1).join(", ")}</p></div><time>${c[1]}</time>`))});
+
+/* contact (email and phone are assembled here to avoid trivial scraping) */
+const mail=["kaushik.sriraman1996","gmail.com"].join("@"),tel=["+91","97109","71771"].join(" ");
+$("#mail").onclick=async()=>{try{await navigator.clipboard.writeText(mail);$("#msg").textContent="Email copied: "+mail}catch(e){$("#msg").textContent="Email: "+mail}};
+$("#tel").onclick=()=>{$("#msg").textContent="Phone: "+tel;$("#tel").hidden=true};
+[["li","linkedin"],["resume","resume"]].forEach(([id,k])=>{if(CONFIG[k]){const a=$("#"+id);a.href=CONFIG[k];a.hidden=false;if(k!="resume"){a.target="_blank";a.rel="noopener"}}});
+
+/* theme */
+const root=document.documentElement;let th;try{th=localStorage.getItem("theme")}catch(e){}
+if(!th)th=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";root.dataset.theme=th;
+$("#theme").onclick=()=>{th=th=="dark"?"light":"dark";root.dataset.theme=th;try{localStorage.setItem("theme",th)}catch(e){}};
+
+/* name wave, tool belt, reveal, nav, effects */
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const nm=$("#name");let n=0;nm.innerHTML="";nm.setAttribute("aria-label","Sankara Narayanan Sriraman");
+"Sankara Narayanan Sriraman".split(" ").forEach(w=>{const ws=E("span","w");ws.setAttribute("aria-hidden","true");[...w].forEach(c=>{const x=E("span","",c);x.style.setProperty("--i",n++);ws.append(x)});nm.append(ws," ")});
+const tools="Karate,Selenium,Cypress,Cucumber,Java,SQL,Bruno,GitHub Actions,Concourse,TeamCity,Python,JavaScript,ALM Octane,JIRA".split(",");
+$("#belt").innerHTML=[...tools,...tools].map(t=>`<span>${t}</span>`).join("");
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll(".card,.aw,details").forEach(e=>{e.classList.add("rv");io.observe(e)});
+const links=[...document.querySelectorAll("nav a")];
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+x.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(e=>so.observe(e));
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+document.addEventListener("pointerdown",e=>{const b=e.target.closest(".btn");if(!b)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=E("span","rip");s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.append(s);setTimeout(()=>s.remove(),600)});
+document.addEventListener("pointermove",e=>{const c=e.target.closest(".card");if(c){const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty("--mx",x+"px");c.style.setProperty("--my",y+"px");if(!RM)c.style.transform=`perspective(700px) rotateX(${(y/r.height-.5)*-6}deg) rotateY(${(x/r.width-.5)*6}deg) translateY(-3px)`}
+ const t=e.target.closest("#top");if(t){const r=t.getBoundingClientRect();t.style.setProperty("--sx",e.clientX-r.left+"px");t.style.setProperty("--sy",e.clientY-r.top+"px")}});
+document.addEventListener("pointerout",e=>{const c=e.target.closest&&e.target.closest(".card");if(c&&!c.contains(e.relatedTarget))c.style.transform=""});
+</script>
+</body>
+</html>
